@@ -62,7 +62,7 @@ const ILLUSTRATIONS = [
   ["A Century of Disasters", "/notepad-ideas-since-2018/disaster-history/", "notepad-ideas-since-2018", "data story of disasters 1900 to 2025"],
 ];
 const TOOLS = [
-  ["Caricature", "/caricature/", "caricature", "selfie to caricature that reads the face: exaggerates what is distinctive against a balanced average of 38,327 FairFace faces, amplifies the expression (FACS Action Units, AffectNet-trained network), and shows how people would read it; runs in the browser, photo never uploaded"],
+  ["Caricature", "/caricature/", "caricature", "selfie to a painted caricature that reads the face: measures what is distinctive against a balanced average of 38,327 FairFace faces and the expression (FACS Action Units, AffectNet-trained network), warps the photo by those measurements, has FLUX.2 paint it from a brief built from the numbers, then re-measures the painting (readability, face-space likeness, skin colour corrected); measured in the browser, the photo is sent only to paint it"],
   ["Space Right Now", "/space-now/", "", "live ISS, crew, launches and NASA photo dashboard"],
   ["Ananta", "/Ananta/", "Ananta", "free wisdom chatbot (Gita, Homer, Plato, Stoics) on free-tier LLMs"],
   ["Avsar", "https://avsar.pages.dev/", "build-what-moves-india", "opportunity finder for India, 147 verified exams, scholarships and jobs; Build What Moves India hackathon"],
