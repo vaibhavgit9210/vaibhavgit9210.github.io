@@ -40,6 +40,7 @@ const GAMES = [
   ["Gyro Games", "/snakegame_pilot/", "snakegame_pilot", "Snake and Gyro Ball played by tilting your phone"],
 ];
 const ILLUSTRATIONS = [
+  ["Late Night Swimclub India", "/late-night-swimclub-india/", "late-night-swimclub-india", "always-on cable TV of free Indian cinema: nine channels, 145 tapes (films up to 1965, Films Division newsreels, NPTEL lectures) streamed from the Internet Archive, on a timetable computed from the clock so everyone sees the same scene, with a pixel-art stepwell and no server"],
   ["Pratima", "/anime-voice-fights/", "anime-voice-fights", "your voice as a rotating 3D point cloud (MFCCs, online PCA)"],
   ["anubhav", "/anubhav/", "anubhav", "realtime music visualizer, nine styles from Chladni plates to a fish shoal"],
   ["bonfire", "/bonfire/", "bonfire", "endless procedural campfire with crackle sounds"],
